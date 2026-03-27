@@ -1,0 +1,25 @@
+{
+  "inicio": "2026-03-27T16:04:43",
+  "frames_total": 544,
+  "modo_frames": {
+    "1": 66,
+    "2": 0,
+    "3": 478,
+    "4": 0
+  },
+  "cores_objetos_total": 990,
+  "contornos_total": 0,
+  "faces_total": 4302,
+  "olhos_total": 0,
+  "formas_total": 0,
+  "formas_por_tipo": {},
+  "pessoas_reconhecidas": {},
+  "objetos_reconhecidos": {},
+  "screenshots_salvos": 0,
+  "referencias_carregadas": {
+    "faces": 0,
+    "objetos": 0
+  },
+  "saida_json": "detecoes_stats.json",
+  "fim": "2026-03-27T16:06:20"
+}
